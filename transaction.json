@@ -1,0 +1,176 @@
+{
+    "issuer_name": "CHASE FREEDOM",
+    "customer_name": "Larry Page",
+    "customer_address": {
+        "zip_code": "97015-5505",
+        "city": "LOS ANGELES",
+        "full_address": "24917 KEYSTONE AVE, LOS ANGELES, CA 97015-5505"
+    },
+    "payment_info": {
+        "due_date": "2024-02-28T00:00:00Z",
+        "minimum_payment": 50.00,
+        "new_balance": 5084.29
+    },
+    "spend_line_items": [
+        {
+            "spend_date": "2024-01-04T00:00:00Z",
+            "spend_description": "LARRY HOPKINS HONDA 7074304151 CA",
+            "amount": 265.40
+        },
+        {
+            "spend_date": "2024-01-04T00:00:00Z",
+            "spend_description": "CICEROS PIZZA SAN JOSE CA",
+            "amount": 28.18
+        },
+        {
+            "spend_date": "2024-01-05T00:00:00Z",
+            "spend_description": "USPS PO 0545640143 LOS ALTOS CA",
+            "amount": 15.60
+        },
+        {
+            "spend_date": "2024-01-07T00:00:00Z",
+            "spend_description": "TRINETHRA SUPER MARKET CUPERTINO CA",
+            "amount": 7.92
+        },
+        {
+            "spend_date": "2024-01-04T00:00:00Z",
+            "spend_description": "SPEEDWAY 5447 LOS ALTOS HIL CA",
+            "amount": 31.94
+        },
+        {
+            "spend_date": "2024-01-06T00:00:00Z",
+            "spend_description": "ATT*BILL PAYMENT 800-288-2020 TX",
+            "amount": 300.29
+        },
+        {
+            "spend_date": "2024-01-07T00:00:00Z",
+            "spend_description": "AMZN Mktp US*RT4G124P0 Amzn.com/bill WA",
+            "amount": 6.53
+        },
+        {
+            "spend_date": "2024-01-07T00:00:00Z",
+            "spend_description": "AMZN Mktp US*RT0Y474Q0 Amzn.com/bill WA",
+            "amount": 21.81
+        },
+        {
+            "spend_date": "2024-01-05T00:00:00Z",
+            "spend_description": "HALAL MEATS SAN JOSE CA",
+            "amount": 24.33
+        },
+        {
+            "spend_date": "2024-01-09T00:00:00Z",
+            "spend_description": "VIVINT INC/US 800-216-5232 UT",
+            "amount": 52.14
+        },
+        {
+            "spend_date": "2024-01-09T00:00:00Z",
+            "spend_description": "COSTCO WHSE #0143 MOUNTAIN VIEW CA",
+            "amount": 75.57
+        },
+        {
+            "spend_date": "2024-01-11T00:00:00Z",
+            "spend_description": "WALGREENS #689 MOUNTAIN VIEW CA",
+            "amount": 18.54
+        },
+        {
+            "spend_date": "2024-01-12T00:00:00Z",
+            "spend_description": "GOOGLE *YouTubePremium g.co/helppay# CA",
+            "amount": 22.99
+        },
+        {
+            "spend_date": "2024-01-13T00:00:00Z",
+            "spend_description": "FEDEX789226298200 Collierville TN",
+            "amount": 117.86
+        },
+        {
+            "spend_date": "2024-01-19T00:00:00Z",
+            "spend_description": "SHELL OIL 57444212500 FREMONT CA",
+            "amount": 7.16
+        },
+        {
+            "spend_date": "2024-01-19T00:00:00Z",
+            "spend_description": "LEXUS OF FREMONT FREMONT CA",
+            "amount": 936.10
+        },
+        {
+            "spend_date": "2024-01-19T00:00:00Z",
+            "spend_description": "STARBUCKS STORE 10885 CUPERTINO CA",
+            "amount": 11.30
+        },
+        {
+            "spend_date": "2024-01-22T00:00:00Z",
+            "spend_description": "TST* CHAAT BHAVAN MOUNTAI MOUNTAIN VIEW CA",
+            "amount": 28.95
+        },
+        {
+            "spend_date": "2024-01-23T00:00:00Z",
+            "spend_description": "AMZN Mktp US*R06VS6MNO Amzn.com/bill WA",
+            "amount": 7.67
+        },
+        {
+            "spend_date": "2024-01-23T00:00:00Z",
+            "spend_description": "UALR REMOTE PAY 501-569-3202 AR",
+            "amount": 2163.19
+        },
+        {
+            "spend_date": "2024-01-23T00:00:00Z",
+            "spend_description": "UALR REMOTE PAY 501-569-3202 AR",
+            "amount": 50.00
+        },
+        {
+            "spend_date": "2024-01-24T00:00:00Z",
+            "spend_description": "AMZN Mktp US*R02SO5L22 Amzn.com/bill WA",
+            "amount": 8.61
+        },
+        {
+            "spend_date": "2024-01-24T00:00:00Z",
+            "spend_description": "TIRUPATHI BHIMAS MILPITAS CA",
+            "amount": 58.18
+        },
+        {
+            "spend_date": "2024-01-25T00:00:00Z",
+            "spend_description": "AMZN Mktp US*R09PP5NE2 Amzn.com/bill WA",
+            "amount": 28.36
+        },
+        {
+            "spend_date": "2024-01-26T00:00:00Z",
+            "spend_description": "COSTCO WHSE #0143 MOUNTAIN VIEW CA",
+            "amount": 313.61
+        },
+        {
+            "spend_date": "2024-01-29T00:00:00Z",
+            "spend_description": "AMZN Mktp US*R25221T90 Amzn.com/bill WA",
+            "amount": 8.72
+        },
+        {
+            "spend_date": "2024-01-29T00:00:00Z",
+            "spend_description": "COMCAST CALIFORNIA 800-COMCAST CA",
+            "amount": 97.00
+        },
+        {
+            "spend_date": "2024-01-29T00:00:00Z",
+            "spend_description": "TRADER JOE S #127 LOS ALTOS CA",
+            "amount": 20.75
+        },
+        {
+            "spend_date": "2024-01-30T00:00:00Z",
+            "spend_description": "Netflix 1 8445052993 CA",
+            "amount": 15.49
+        },
+        {
+            "spend_date": "2024-01-30T00:00:00Z",
+            "spend_description": "ATT*BILL PAYMENT 800-288-2020 TX",
+            "amount": 300.35
+        },
+        {
+            "spend_date": "2024-01-30T00:00:00Z",
+            "spend_description": "APNI MANDI FARMERS MARKE SUNNYVALE CA",
+            "amount": 36.76
+        },
+        {
+            "spend_date": "2024-02-01T00:00:00Z",
+            "spend_description": "APPLE.COM/BILL 866-712-7753 CA",
+            "amount": 2.99
+        }
+    ]
+}
